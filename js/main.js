@@ -3,7 +3,7 @@
 // 2) UI: boot loader, typing role, reveal-on-scroll, nav, counters, tilt cards.
 // 3) AI demos: RAG pipeline walkthrough + simulated SSE chat (scripted, clearly labelled).
 import * as THREE from 'three';
-import { paintCovers } from './covers.js?v=4';
+import { paintCovers } from './covers.js?v=5';
 
 // project covers: generated illustrations + a category label on each card
 paintCovers();

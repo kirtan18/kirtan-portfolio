@@ -70,20 +70,20 @@ const COVERS = {
       ${mono(16, 212, 'AI-REVIEW GATED PUBLISHING', C.dim, 8)}`;
   }, C.pink, C.lime),
 
-  // RAG evaluation lab: retrieval metrics bar chart
+  // RAG evaluation lab: PDF → OCR → vectors → cited answer pipeline
   'rag-lab': () => frame((id) => {
-    const bars = [['R@5', .79], ['R@10', .90], ['MRR', .76], ['Faith', .86], ['Num', .81]];
-    const g = bars.map(([l, v], i) => {
-      const h = v * 130, x = 70 + i * 58;
-      return `<rect x="${x}" y="${178 - h}" width="34" height="${h}" rx="5" fill="url(#${id}g)" opacity="${i < 3 ? 1 : .55}">
-        <animate attributeName="height" from="0" to="${h}" dur="1.2s" fill="freeze"/><animate attributeName="y" from="178" to="${178 - h}" dur="1.2s" fill="freeze"/></rect>
-        ${mono(x + 17, 170 - h, v.toFixed(2), C.text, 9, 'middle')}${mono(x + 17, 192, l, C.dim, 8, 'middle')}`;
+    const steps = [['PDF', '📄'], ['OCR', '🔎'], ['pgvector', '🧭'], ['Claude', '✦']];
+    const g = steps.map(([l, ic], i) => {
+      const x = 28 + i * 92;
+      return `${panel(x, 78, 70, 62, 10)}
+        <text x="${x + 35}" y="110" font-size="20" text-anchor="middle">${ic}</text>
+        ${mono(x + 35, 130, l, i === 3 ? C.cyan : C.text, 8, 'middle')}
+        ${i < 3 ? `<line x1="${x + 72}" y1="109" x2="${x + 90}" y2="109" stroke="url(#${id}g)" stroke-width="2"/>
+        <circle r="3" fill="${C.cyan}"><animateMotion dur="1.6s" begin="${i * .4}s" repeatCount="indefinite" path="M${x + 72},109 L${x + 90},109"/></circle>` : ''}`;
     }).join('');
-    return `<line x1="58" y1="178" x2="360" y2="178" stroke="${C.line}"/>
-      ${[0.25, .5, .75, 1].map((t) => `<line x1="58" y1="${178 - t * 130}" x2="360" y2="${178 - t * 130}" stroke="rgba(140,160,255,.07)"/>`).join('')}
-      ${g}
-      ${mono(16, 24, 'eval · 71 gold questions · LLM judge', C.cyan, 8)}
-      ${mono(16, 212, 'pgvector · bge-m3 · hybrid RRF', C.dim, 8)}`;
+    return `${g}
+      ${mono(16, 24, 'eval · 71 hand-verified questions', C.cyan, 8)}
+      ${mono(16, 212, 'Docling · PaddleOCR · bge-m3 · hybrid RRF', C.dim, 8)}`;
   }, C.cyan, C.violet),
 
   // Document QA: PDFs → chunks/vectors → cited answer

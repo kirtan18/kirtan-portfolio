@@ -78,8 +78,8 @@
         <div class="stat"><b data-count="500" data-suffix="+">0</b><span>DSA PROBLEMS SOLVED</span></div>
       </div>
       <div class="marquee"><div class="track">
-        <span>RAG Pipelines</span><span>Model Context Protocol</span><span>Claude</span><span>OpenRouter / LiteLLM</span><span>SSE Streaming</span><span>LLM Evaluation</span><span>Typesense BM25</span><span>pgvector</span><span>Node.js</span><span>TypeScript</span><span>React.js</span><span>PostgreSQL · PostGIS</span><span>AWS</span><span>Socket.IO</span><span>RabbitMQ</span><span>RBAC</span><span>Docker</span>
-        <span>RAG Pipelines</span><span>Model Context Protocol</span><span>Claude</span><span>OpenRouter / LiteLLM</span><span>SSE Streaming</span><span>LLM Evaluation</span><span>Typesense BM25</span><span>pgvector</span><span>Node.js</span><span>TypeScript</span><span>React.js</span><span>PostgreSQL · PostGIS</span><span>AWS</span><span>Socket.IO</span><span>RabbitMQ</span><span>RBAC</span><span>Docker</span>
+        <span>RAG Pipelines</span><span>Model Context Protocol</span><span>Claude</span><span>OpenRouter / LiteLLM</span><span>LLM Evaluation</span><span>Typesense BM25</span><span>pgvector</span><span>Node.js</span><span>TypeScript</span><span>React.js</span><span>PostgreSQL · PostGIS</span><span>AWS</span><span>Socket.IO</span><span>RabbitMQ</span><span>Docker</span>
+        <span>RAG Pipelines</span><span>Model Context Protocol</span><span>Claude</span><span>OpenRouter / LiteLLM</span><span>LLM Evaluation</span><span>Typesense BM25</span><span>pgvector</span><span>Node.js</span><span>TypeScript</span><span>React.js</span><span>PostgreSQL · PostGIS</span><span>AWS</span><span>Socket.IO</span><span>RabbitMQ</span><span>Docker</span>
       </div></div>
     </div>
 
@@ -131,7 +131,7 @@
           <div class="ai-card reveal"><div class="glow" style="background:var(--cyan)"></div><div class="ico">🧠</div><h3>RAG Compliance Chatbot</h3><p>8-stage retrieval: LLM intent and geography extraction, synonym expansion, Typesense BM25, PostgreSQL detail fetch and cited LLM synthesis.</p><div class="metric">~500 ms to first token · SSE · team project</div></div>
           <div class="ai-card reveal d1"><div class="glow" style="background:var(--violet)"></div><div class="ico">🔌</div><h3>MCP Server for Claude</h3><p>A Model Context Protocol server that lets Claude and other agents query compliance data and create research requests and technical memos, behind OAuth.</p><div class="metric">15 tools · OAuth PKCE · team project</div></div>
           <div class="ai-card reveal d2"><div class="glow" style="background:var(--pink)"></div><div class="ico">🔍</div><h3>AI Review Pipeline</h3><p>Accuracy, grammar, formatting, standards and OCR checks that gate technical-memo submissions before they publish.</p><div class="metric">5 checks · team · I built the memos it gates</div></div>
-          <div class="ai-card reveal d3"><div class="glow" style="background:var(--lime)"></div><div class="ico">📊</div><h3>Evaluation & Cost</h3><p>On the team platform: a 20-case eval suite, per-query cost tracking and usage analytics. In my own RAG research: 71 gold questions scored by an LLM judge.</p><div class="metric">Recall@10 0.90 in RAG R&D</div></div>
+          <div class="ai-card reveal d3"><div class="glow" style="background:var(--lime)"></div><div class="ico">📊</div><h3>Evaluation & Cost</h3><p>On the team platform: a 20-case eval suite, per-query cost tracking and usage analytics. In my own RAG research: 71 hand-verified gold questions.</p><div class="metric">20-case eval suite · 71 gold questions</div></div>
         </div>
 
         <!-- 01 RAG PIPELINE -->
@@ -259,26 +259,25 @@
           </div>
           <div class="duo">
             <div class="glass reveal">
-              <div class="tags" style="margin-bottom:14px"><span class="tag ai">Python</span><span class="tag ai">pgvector · HNSW</span><span class="tag ai">bge-m3</span><span class="tag ai">Claude</span><span class="tag">Streamlit</span><span class="tag">Docling · Tesseract</span></div>
+              <div class="tags" style="margin-bottom:14px"><span class="tag ai">pgvector · HNSW</span><span class="tag ai">bge-m3</span><span class="tag ai">Claude</span><span class="tag">Streamlit</span><span class="tag">Docling · PaddleOCR</span></div>
               <h4>Regulation RAG Evaluation Lab</h4>
               <p>Classifies each page (digital, scanned or low-text) and picks the best text source for it. Detects legislative strike-outs, chunks by section and table, and offers vector, keyword and hybrid (RRF) search. Claude answers with verified citations, and the model isn't called at all when nothing relevant is found.</p>
               <ul class="list-check">
                 <li>71 hand-verified questions across 11 categories</li>
-                <li>LLM judge scores faithfulness and numerical accuracy</li>
-                <li>Vector search: <b style="color:var(--cyan)">Recall@5 0.79 · Recall@10 0.90 · MRR 0.76</b></li>
+                <li>Vector, keyword and hybrid retrieval compared side by side</li>
                 <li>Finding: pure vector beat hybrid on this corpus</li>
               </ul>
               <div class="bars"><i style="height:79%"></i><i style="height:90%"></i><i style="height:76%"></i><i style="height:62%"></i><i style="height:71%"></i><i style="height:84%"></i><i style="height:68%"></i><i style="height:88%"></i></div>
             </div>
             <div class="glass reveal d1">
-              <div class="tags" style="margin-bottom:14px"><span class="tag ai">TypeScript</span><span class="tag ai">Express 5</span><span class="tag ai">pgvector</span><span class="tag ai">Anthropic SDK</span><span class="tag">Python worker</span><span class="tag">Docker</span></div>
+              <div class="tags" style="margin-bottom:14px"><span class="tag ai">TypeScript</span><span class="tag ai">Express 5</span><span class="tag ai">pgvector</span><span class="tag ai">Anthropic SDK</span><span class="tag">Docker</span></div>
               <h4>Document QA Platform</h4>
               <p>A production-minded platform for asking questions across many PDFs at once, built in phases with a design doc and report for each phase. PostgreSQL is the database and also the job queue (LISTEN/NOTIFY), so there's no separate broker.</p>
               <ul class="list-check">
                 <li>Bulk upload, staged background jobs, timeouts and cancellation</li>
                 <li>Crash recovery, including a real SIGKILL test; heartbeats and <code>/ready</code></li>
                 <li>~130 tests (vitest + supertest)</li>
-                <li>Roadmap: structure-aware chunking, hybrid search + RRF, Claude Haiku re-ranking, an "insufficient evidence" reply, and Recall@K / MRR evals</li>
+                <li>Roadmap: structure-aware chunking, hybrid search + RRF, Claude Haiku re-ranking, an "insufficient evidence" reply, and retrieval evals</li>
               </ul>
             </div>
           </div>
@@ -381,13 +380,13 @@
           </article>
           <article class="glass proj reveal" data-cat="ai">
             <div class="shot"><img data-slot src="assets/img/projects/rag-lab.jpg" alt="RAG evaluation lab" style="display:none" /><div class="art" data-label="assets/img/projects/rag-lab.jpg">🧪</div></div>
-            <div class="body"><div class="meta">R&D · PYTHON</div><h4>Regulation RAG Evaluation Lab</h4>
-              <p>pgvector + bge-m3, hybrid RRF search, verified citations from Claude, and 71 gold questions scored by an LLM judge. Recall@10 0.90.</p>
-              <div class="tags"><span class="tag ai">pgvector</span><span class="tag ai">LLM-as-judge</span><span class="tag">Streamlit</span></div></div>
+            <div class="body"><div class="meta">R&D · RAG</div><h4>Regulation RAG Evaluation Lab</h4>
+              <p>Docling + PaddleOCR parsing, bge-m3 embeddings in pgvector, hybrid RRF search and source-verified citations from Claude, benchmarked on 71 hand-verified questions.</p>
+              <div class="tags"><span class="tag ai">pgvector</span><span class="tag ai">Hybrid search</span><span class="tag">Streamlit</span></div></div>
           </article>
           <article class="glass proj reveal d1" data-cat="ai backend">
             <div class="shot"><img data-slot src="assets/img/projects/doc-qa.jpg" alt="Document QA platform" style="display:none" /><div class="art" data-label="assets/img/projects/doc-qa.jpg">📚</div></div>
-            <div class="body"><div class="meta">R&D · TYPESCRIPT + PYTHON</div><h4>Document QA Platform</h4>
+            <div class="body"><div class="meta">R&D · TYPESCRIPT</div><h4>Document QA Platform</h4>
               <p>Grounded answers across many PDFs at once. Postgres doubles as the job queue, crash recovery is tested, and ~130 tests cover it so far, with the retrieval phases planned next.</p>
               <div class="tags"><span class="tag ai">RAG</span><span class="tag">Express 5</span><span class="tag">Docker</span></div></div>
           </article>
@@ -399,7 +398,7 @@
           </article>
           <article class="glass proj reveal" data-cat="backend data">
             <div class="shot"><img data-slot src="assets/img/projects/equation.jpg" alt="Equation engine" style="display:none" /><div class="art" data-label="assets/img/projects/equation.jpg">🧮</div></div>
-            <div class="body"><div class="meta">2025 — 2026 · CCT · ~130 COMMITS</div><h4>Equation Engine & Computable Variables</h4>
+            <div class="body"><div class="meta">2025 — 2026 · CCT</div><h4>Equation Engine & Computable Variables</h4>
               <p>Server-side mathjs evaluation using design-criteria, GIS, standalone and output variables. Includes unit conversion, location-aware seismic and wind hazard inputs, and 2D table variables.</p>
               <div class="tags"><span class="tag">mathjs</span><span class="tag">GIS</span><span class="tag">PostgreSQL</span></div></div>
           </article>
@@ -442,8 +441,8 @@
           <article class="glass proj reveal d1" data-cat="web">
             <div class="shot"><img data-slot src="assets/img/projects/cront.jpg" alt="CRONT Global Trade website" style="display:none" /><div class="art" data-label="assets/img/projects/cront.jpg">🌍</div></div>
             <div class="body"><div class="meta">FREELANCE · LIVE</div><h4>CRONT Global Trade website</h4>
-              <p>The production site for a Gujarat spice and rice exporter, with a Three.js 3D globe hero, hosted on Vercel. A Python generator builds every page, the sitemap and the SEO data from one source.</p>
-              <div class="tags"><span class="tag">Three.js</span><span class="tag">Python</span><span class="tag">SEO</span></div></div>
+              <p>The production site for a Gujarat spice and rice exporter, with a Three.js 3D globe hero, hosted on Vercel. A static-site generator builds every page, the sitemap and the SEO data from one source.</p>
+              <div class="tags"><span class="tag">Three.js</span><span class="tag">Static site</span><span class="tag">SEO</span></div></div>
           </article>
           <article class="glass proj reveal d2" data-cat="backend infra">
             <div class="shot"><img data-slot src="assets/img/projects/platform.jpg" alt="Platform services" style="display:none" /><div class="art" data-label="assets/img/projects/platform.jpg">🧩</div></div>
@@ -462,14 +461,14 @@
         <h2 class="title reveal">The <em>toolbox</em>.</h2>
         <div class="skills-layout">
           <div class="glass skill-group ai-skills reveal"><h4>✦ AI & LLM</h4><div class="tags">
-            <span class="tag ai">RAG Pipelines</span><span class="tag ai">Model Context Protocol (MCP)</span><span class="tag ai">Claude / Anthropic SDK</span><span class="tag ai">Claude Code Skills</span><span class="tag ai">OpenRouter</span><span class="tag ai">LiteLLM Gateway</span><span class="tag ai">Prompt Engineering</span><span class="tag ai">LLM Evaluation</span><span class="tag ai">LLM-as-Judge</span><span class="tag ai">Token & Cost Tracking</span><span class="tag ai">SSE Streaming</span><span class="tag ai">Typesense BM25</span><span class="tag ai">pgvector · HNSW</span><span class="tag ai">Hybrid Search · RRF</span><span class="tag ai">Embeddings (bge-m3)</span><span class="tag ai">OCR · Docling</span><span class="tag ai">Recall@K · MRR</span><span class="tag ai">OAuth for MCP</span>
+            <span class="tag ai">RAG Pipelines</span><span class="tag ai">Model Context Protocol (MCP)</span><span class="tag ai">Claude / Anthropic SDK</span><span class="tag ai">Claude Code Skills</span><span class="tag ai">OpenRouter</span><span class="tag ai">LiteLLM Gateway</span><span class="tag ai">Prompt Engineering</span><span class="tag ai">LLM Evaluation</span><span class="tag ai">Typesense BM25</span><span class="tag ai">pgvector · HNSW</span><span class="tag ai">Hybrid Search · RRF</span><span class="tag ai">Embeddings (bge-m3)</span><span class="tag ai">PaddleOCR · Docling</span><span class="tag ai">OAuth for MCP</span>
           </div></div>
-          <div class="glass skill-group reveal"><h4>Languages</h4><div class="tags"><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">C / C++</span><span class="tag">SQL</span><span class="tag">Python</span></div></div>
+          <div class="glass skill-group reveal"><h4>Languages</h4><div class="tags"><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">C / C++</span><span class="tag">SQL</span></div></div>
           <div class="glass skill-group reveal d1"><h4>Frontend</h4><div class="tags"><span class="tag">React.js</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Responsive Web Apps</span><span class="tag">REST API Integration</span></div></div>
           <div class="glass skill-group reveal"><h4>Backend</h4><div class="tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">Socket.IO</span><span class="tag">RabbitMQ</span><span class="tag">Joi</span><span class="tag">mathjs</span></div></div>
           <div class="glass skill-group reveal d1"><h4>Databases & Search</h4><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">PostGIS</span><span class="tag">CockroachDB</span><span class="tag">MongoDB</span><span class="tag">Redis</span><span class="tag">Typesense</span><span class="tag">pgvector</span></div></div>
           <div class="glass skill-group reveal"><h4>Cloud & DevOps</h4><div class="tags"><span class="tag">AWS (S3, CloudFront)</span><span class="tag">GCP</span><span class="tag">Docker</span><span class="tag">Git · GitLab CI</span><span class="tag">Husky · ESLint · SonarJS</span></div></div>
-          <div class="glass skill-group reveal d1"><h4>Architecture & Tools</h4><div class="tags"><span class="tag">System Design</span><span class="tag">Distributed Systems</span><span class="tag">RBAC</span><span class="tag">Swagger</span><span class="tag">Postman</span><span class="tag">Mocha</span><span class="tag">Chai</span></div></div>
+          <div class="glass skill-group reveal d1"><h4>Architecture & Tools</h4><div class="tags"><span class="tag">System Design</span><span class="tag">Distributed Systems</span><span class="tag">Swagger</span><span class="tag">Postman</span><span class="tag">Mocha</span><span class="tag">Chai</span></div></div>
         </div>
       </div>
     </section>
@@ -505,6 +504,6 @@
 
   <footer>© <span id="year"></span> Kirtan Prajapati · Ahmedabad, India</footer>
 
-  <script type="module" src="js/main.js?v=5"></script>
+  <script type="module" src="js/main.js?v=6"></script>
 </body>
 </html>
