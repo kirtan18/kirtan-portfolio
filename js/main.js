@@ -280,7 +280,7 @@ bootLines.forEach((l, i) => {
 setTimeout(() => document.getElementById('loader').classList.add('done'), 1300);
 
 // typing role
-const roles = ['AI / LLM Engineer', 'RAG & MCP Builder', 'Full Stack Software Engineer', 'Node.js · TypeScript · React · AWS', 'Distributed Systems Engineer'];
+const roles = ['AI Engineer', 'Generative AI · RAG · MCP', 'Agentic AI & LLM Systems', 'Python · Node.js · TypeScript', 'Full Stack Software Engineer'];
 const typedEl = document.querySelector('.typed');
 let ri = 0, ci = 0, deleting = false;
 function typeLoop() {
